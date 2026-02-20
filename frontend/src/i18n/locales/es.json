@@ -1,0 +1,242 @@
+{
+  "common": {
+    "loading": "Cargando...",
+    "error": "Error",
+    "success": "Éxito",
+    "cancel": "Cancelar",
+    "save": "Guardar",
+    "delete": "Eliminar",
+    "edit": "Editar",
+    "back": "Volver",
+    "continue": "Continuar",
+    "submit": "Enviar",
+    "close": "Cerrar",
+    "confirm": "Confirmar",
+    "search": "Buscar",
+    "filter": "Filtrar",
+    "actions": "Acciones"
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "chat": "Chat",
+    "subscription": "Suscripción",
+    "admin": "Admin",
+    "logout": "Salir",
+    "login": "Iniciar Sesión"
+  },
+  "landing": {
+    "title": "ChatGPT y Gemini",
+    "titleSuffix": "en una sola plataforma",
+    "subtitle": "Accede a los mejores modelos de IA con un plan mensual fijo. Sin costos ocultos, sin sorpresas.",
+    "cta": "Comenzar Prueba Gratuita",
+    "viewPlans": "Ver Planes",
+    "trustBadge": "Plataforma líder en México",
+    "trust1": "5 mensajes gratis",
+    "trust2": "Sin tarjeta de crédito",
+    "trust3": "Cancela cuando quieras",
+    "features": {
+      "title": "Características",
+      "dualModels": {
+        "title": "Dos Modelos en Uno",
+        "description": "Accede a ChatGPT y Gemini desde una sola plataforma. Elige el mejor modelo para cada tarea o déjanos elegir automáticamente."
+      },
+      "fixedPrice": {
+        "title": "Precio Fijo Mensual",
+        "description": "Sin costos por uso. Paga un precio fijo mensual y usa todo lo que necesites dentro de tu plan. Sin sorpresas."
+      },
+      "secure": {
+        "title": "Seguro y Confiable",
+        "description": "Verificación por SMS, datos encriptados y cumplimiento con estándares de seguridad empresarial."
+      }
+    },
+    "pricing": {
+      "title": "Planes simples y transparentes",
+      "subtitle": "Elige el plan que mejor se adapte a tus necesidades",
+      "popular": "Más Popular",
+      "basic": {
+        "name": "Básico",
+        "price": "29",
+        "messages": "500 mensajes/mes",
+        "features": {
+          "1": "500 mensajes/mes",
+          "2": "Acceso a ChatGPT y Gemini",
+          "3": "Soporte por email",
+          "4": "Historial de conversaciones"
+        },
+        "cta": "Comenzar Ahora"
+      },
+      "premium": {
+        "name": "Premium",
+        "price": "59",
+        "messages": "1,500 mensajes/mes",
+        "features": {
+          "1": "1,500 mensajes/mes",
+          "2": "Acceso a ChatGPT y Gemini",
+          "3": "Soporte prioritario",
+          "4": "Historial extendido",
+          "5": "Respuestas más rápidas"
+        },
+        "cta": "Comenzar Ahora"
+      },
+      "business": {
+        "name": "Empresarial",
+        "price": "99",
+        "messages": "Mensajes ilimitados",
+        "features": {
+          "1": "Mensajes ilimitados",
+          "2": "Acceso a ChatGPT y Gemini",
+          "3": "Soporte 24/7",
+          "4": "Acceso a API",
+          "5": "Cuenta dedicada",
+          "6": "Facturación empresarial"
+        },
+        "cta": "Comenzar Ahora"
+      }
+    },
+    "ctaSection": {
+      "title": "¿Listo para comenzar?",
+      "subtitle": "Únete a cientos de empresas que ya están usando nuestra plataforma",
+      "button": "Comenzar Prueba Gratuita"
+    },
+    "footer": {
+      "copyright": "© 2024 AI Chat Platform. Todos los derechos reservados."
+    }
+  },
+  "auth": {
+    "register": {
+      "title": "Crear Cuenta",
+      "subtitle": "Ingresa tu número de teléfono para comenzar",
+      "phoneLabel": "Número de Teléfono",
+      "phonePlaceholder": "+52 123 456 7890",
+      "phoneHelp": "Te enviaremos un código de verificación por SMS para confirmar tu número",
+      "submit": "Continuar",
+      "submitting": "Enviando...",
+      "hasAccount": "¿Ya tienes una cuenta?",
+      "loginLink": "Iniciar sesión",
+      "trust1": "Verificación segura",
+      "trust2": "Sin tarjeta de crédito",
+      "trust3": "Prueba gratuita"
+    },
+    "verify": {
+      "title": "Verifica tu número",
+      "subtitle": "Ingresa el código de 6 dígitos que enviamos a",
+      "codeLabel": "Código de verificación",
+      "submit": "Verificar Código",
+      "verifying": "Verificando...",
+      "resend": "¿No recibiste el código?",
+      "resendButton": "Reenviar código",
+      "help": "El código expira en 10 minutos. Si no lo recibes, verifica que tu número sea correcto."
+    },
+    "login": {
+      "title": "Iniciar Sesión",
+      "subtitle": "Ingresa tu número de teléfono",
+      "phoneLabel": "Número de Teléfono",
+      "submit": "Continuar",
+      "noAccount": "¿No tienes una cuenta?",
+      "registerLink": "Regístrate"
+    }
+  },
+  "dashboard": {
+    "welcome": "¡Bienvenido de vuelta! 👋",
+    "subtitle": "Tu plataforma de chat AI está lista para usar",
+    "subscription": {
+      "title": "Tu Suscripción",
+      "subtitle": "Gestiona tu plan y uso",
+      "active": "✓ Activa",
+      "pending": "⏳ Pendiente",
+      "plan": "Plan",
+      "price": "Precio Mensual",
+      "renewal": "Renovación",
+      "usage": "Mensajes usados este mes",
+      "limitWarning": "Estás cerca de tu límite mensual",
+      "manage": "Gestionar Suscripción",
+      "noSubscription": {
+        "title": "No tienes una suscripción activa",
+        "description": "Suscríbete ahora para acceder a ChatGPT y Gemini sin límites. Elige el plan que mejor se adapte a tus necesidades.",
+        "cta": "Ver Planes"
+      }
+    },
+    "quickActions": {
+      "chat": {
+        "title": "Iniciar Chat",
+        "description": "Comienza una nueva conversación con AI"
+      },
+      "subscription": {
+        "title": "Gestionar Suscripción",
+        "description": "Actualiza tu plan o método de pago"
+      }
+    },
+    "stats": {
+      "messages": "Mensajes este mes",
+      "plan": "Plan Actual",
+      "status": "Estado"
+    }
+  },
+  "chat": {
+    "modelSelector": "Selecciona el modelo de IA",
+    "auto": "Auto",
+    "autoDesc": "Recomendado",
+    "chatgpt": "ChatGPT",
+    "chatgptDesc": "OpenAI",
+    "gemini": "Gemini",
+    "geminiDesc": "Google",
+    "empty": {
+      "title": "Comienza una conversación",
+      "description": "Elige un modelo de IA y escribe tu mensaje. Puedes hacer preguntas, pedir ayuda con tareas, o simplemente conversar."
+    },
+    "inputPlaceholder": "Escribe tu mensaje aquí...",
+    "inputHint": "Enter para enviar",
+    "inputDisclaimer": "Las respuestas de IA pueden contener errores. Verifica la información importante.",
+    "thinking": "Pensando...",
+    "modelLabel": "Modelo",
+    "autoModel": "Selección automática"
+  },
+  "subscription": {
+    "title": "Planes y Suscripción",
+    "subtitle": "Elige el plan que mejor se adapte a tus necesidades",
+    "current": "Tu Plan Actual",
+    "currentTitle": "Suscripción Actual",
+    "currentPlan": "Plan {{plan}} - ${{amount}}/mes",
+    "status": {
+      "active": "Activa",
+      "pending": "Pendiente"
+    },
+    "messages": {
+      "unlimited": "Mensajes ilimitados",
+      "limited": "{{count}} mensajes/mes"
+    },
+    "features": {
+      "chatgpt": "Acceso a ChatGPT",
+      "gemini": "Acceso a Gemini",
+      "history": "Historial de conversaciones",
+      "priority": "Soporte prioritario",
+      "support24": "Soporte 24/7",
+      "api": "API Access"
+    },
+    "button": {
+      "current": "Plan Actual",
+      "subscribe": "Suscribirse"
+    },
+    "errors": {
+      "loadPlans": "Error al cargar planes",
+      "create": "Error al crear suscripción"
+    },
+    "stripePending": "Integración de Stripe pendiente. Por favor contacta al administrador.",
+    "upgrade": "Actualizar Plan",
+    "manage": "Gestionar Suscripción"
+  },
+  "errors": {
+    "generic": "Algo salió mal. Por favor intenta nuevamente.",
+    "network": "Error de conexión. Verifica tu internet.",
+    "unauthorized": "No autorizado. Por favor inicia sesión.",
+    "notFound": "No encontrado",
+    "serverError": "Error del servidor"
+  },
+  "success": {
+    "registered": "¡Registro exitoso!",
+    "verified": "¡Cuenta verificada exitosamente!",
+    "codeSent": "Código de verificación enviado",
+    "saved": "Guardado exitosamente",
+    "deleted": "Eliminado exitosamente"
+  }
+}

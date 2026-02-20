@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Plataforma de Chat AI - ChatGPT y Gemini</title>
+    <script>
+      // Apply theme before React renders to prevent flash
+      (function() {
+        const getSystemTheme = () => {
+          return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        };
+        const getStoredTheme = () => {
+          try {
+            return localStorage.getItem('theme-preference');
+          } catch (e) {
+            return null;
+          }
+        };
+        const theme = getStoredTheme() || getSystemTheme();
+        const root = document.documentElement;
+        root.classList.remove('light', 'dark');
+        root.classList.add(theme);
+        root.setAttribute('data-theme', theme);
+        console.log('Initial theme applied:', theme);
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
